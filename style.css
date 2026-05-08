@@ -1,0 +1,320 @@
+body{
+    margin: 0;
+    padding:0;
+}
+
+/*HEADER AND NAVIGATIONNNN*/
+#header {                
+    background-color: black;                
+    color: white;                
+    display: flex;                
+    font-size: 50px;                
+    justify-content: space-between;                
+    font-family:fantasy;                
+    letter-spacing: 20px;       
+}
+
+#header img {
+    height: 50px;
+    width: 50px;
+    align-content: right;
+}
+
+#navi ul {
+    background-color: black;
+    list-style-type: none;
+    display: flex;
+    justify-content: right;
+    padding: 10px;
+    margin:0;
+}
+
+#navi a:hover {
+    background-color: rgb(104, 15, 15);                 
+}            
+
+#navi a {
+    color: white;
+    padding-top:10px;
+    padding-bottom: 10px;
+    padding-left: 30px;
+    padding-right: 30px;                
+    text-decoration: none;
+    font-weight: bold;
+    transition:0.3s;
+}
+
+/*HOME PAGEEE*/
+#container img{
+    width:100%;
+    height: 90%;               
+}
+
+#container{
+    position:relative;
+    text-align: center;
+    color: black;
+}
+            
+#container hr {
+    border:0;
+    border-top: 2px solid white;            
+}
+
+#container button {
+    padding: 5;
+    padding-left: 80;
+    padding-right: 80;
+    border: 4px solid red;
+    cursor: pointer;
+    font-family: monospace;
+    font-size: 20;
+}
+
+.button{
+    padding: 5px 80px;
+    border: 4px solid red;
+    cursor: pointer;
+    font-family: monospace;
+    font-size: 20px;
+    text-decoration: none;
+    color:black;
+    background-color: white;
+    display: inline-block;
+}
+            
+.text-overlay {
+    font-size: 20;
+    position: absolute;
+    width: 70%;
+    color:white;
+    top: 20%;
+    left: 10%;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 60px;
+    border: 4px solid white;
+    border-radius: 8px;
+}
+
+
+/*FOOOTERRRR*/
+#footer {
+    display: flex;
+    background-color: black;
+    color: white;
+}
+
+img.round-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-left: 5%;
+    margin-top: 2%;
+    border: 2px solid red;
+}
+
+#sec1{
+    text-align: center;
+    font-family: "Lucida Handwriting", cursive;
+    display: grid;
+    place-items: center;
+    align-items: center;
+    width:25%;
+}
+#sec2{ 
+    text-align: center;  
+    width:25%;
+}
+#sec2 ul{
+    padding-left: 40%;
+    text-align: left;
+    list-style-type: none
+}
+#sec2 a{
+    color: white;
+    text-decoration: none;
+}
+
+#sec3{
+    text-align: center;
+    width:25%;
+}
+#sec3 .phone,
+#sec3 .email,
+#sec3 .map{
+    display: flex;
+    width: 60px;
+    height: 60px;
+    margin-left: 5%;
+    margin-bottom: 10px;
+    background-image: url("icons.png");
+    background-repeat: no-repeat;
+}
+.phone {
+    background-position: 0 0;
+}
+.email {
+    background-position: 0 -30px;
+}
+.map {
+    background-position: 0 -120px;
+}
+
+#sec4{
+    text-align: center;
+    width:25%;
+}
+.map-container iframe {
+    width: 300px;
+    height: 300px;
+    filter: grayscale(100%);
+    padding-bottom: 10%;
+}
+
+/*SERVICEEESSSSS*/
+#services .para1-2{
+    display: flex;
+}
+#services .para3-4{
+    display: flex;
+}
+#services .para1{
+    height: 50%;
+    width: 50%;
+    padding: 20px;
+}
+#services .para2{
+    height: 50%;
+    width: 50%;
+    padding: 20px;
+}
+#services .para3{
+    height: 50%;
+    width: 50%;
+    padding: 20px;
+}
+#services .para4{
+    height: 50%;
+    width: 50%;
+    padding: 20px;
+}
+.para1 img{
+    height: 15%;
+    width:15%;
+}
+.para2 img{
+    height: 15%;
+    width:15%;
+}
+.para3 img{
+    height: 15%;
+    width:15%;
+}
+.para4 img{
+    height: 15%;
+    width:15%;
+}
+.button1{
+    padding: 5px 80px;
+    border-radius: 20px;
+    font-family: monospace;
+    font-size: 16px;
+    text-decoration: none;
+    color:black;
+    background-color: #ffd900;
+    letter-spacing: 8px;
+    display: block;
+    width: fit-content;
+    margin-left: auto;
+}
+
+#services img {
+    border-style: groove;
+    border-color: #ffd900;
+}
+
+#about {
+    display: flex;
+}
+.pic img{
+    height: 100%;
+    width: 70%;
+    padding-left: 20%;
+}
+.abt img{
+    height: 50%;
+    width: 60%;
+    padding-left: 15%;
+    padding-top: 5%;
+}
+.button2{
+    text-decoration: none;
+    color: black;
+    display: block;
+    width: fit-content;
+    margin: auto;
+    border: 0.5px solid black;
+    border-radius: 3px;
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+
+}
+
+#customers {
+    background-color: gray;
+}
+#customers h2{
+    color: #CCCC00;
+    font-family: serif;
+    letter-spacing: 2px;
+    font-size: 22px;
+    text-transform: capitalize;
+    padding-left: 8.5%;
+    padding-top: 20px;
+}
+#customers span{
+    font-size: 30px;
+}
+#customers hr {
+    border:0;
+    border-top: 4px solid white; 
+    width: 15%;
+    margin-left: 8.5%;
+    margin-top: -20px;
+    margin-bottom: 20px;
+              
+}
+
+.reviewbox {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 10px;
+    
+}
+.review {
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,1);
+    padding:50px;
+    background-color: white;
+    width: 20%;
+    text-align: center;
+    
+}
+.review img{
+    border-radius: 50%;
+    height: 18%;
+    width: 40%;
+}
+.review p{
+    width: 70%;
+    padding-left: 15%;
+    font-family: "Lucida Handwriting", cursive;
+    color: gray;
+}
+.review h5 {
+    color: gray;
+}
